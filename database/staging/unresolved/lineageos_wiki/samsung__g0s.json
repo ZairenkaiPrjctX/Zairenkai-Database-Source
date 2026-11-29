@@ -5,16 +5,16 @@
   "codename": "g0s",
   "codename_key": "g0s",
   "codename_status": "community_reported",
-  "discovered_at": "2026-11-28T11:58:47Z",
+  "discovered_at": "2026-11-29T12:11:03Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "g0s.yml (blob 2b4b8b228465): codename 'g0s', name 'Galaxy S22+'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-11-28T11:58:48Z",
+      "retrieved_at": "2026-11-29T12:11:05Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/f06e69334e2d5c71ee4f1aa51f5eb370da1a4752/_data/devices/g0s.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/44d793fd83116b8780ea3e07bce0e97d6a546993/_data/devices/g0s.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -47,9 +47,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "2b4b8b2284655dc0dfccb0712f30e69d457b9532",
-    "snapshot": "f06e69334e2d5c71ee4f1aa51f5eb370da1a4752",
+    "snapshot": "44d793fd83116b8780ea3e07bce0e97d6a546993",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/f06e69334e2d5c71ee4f1aa51f5eb370da1a4752/_data/devices/g0s.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/44d793fd83116b8780ea3e07bce0e97d6a546993/_data/devices/g0s.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
