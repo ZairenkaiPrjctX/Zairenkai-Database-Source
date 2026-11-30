@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-23T15:18:46Z",
+  "checked_at": "2026-11-30T16:07:57Z",
   "errors": [],
   "items": [
     {
@@ -790,38 +790,21 @@
       "url": "https://gitlab.com/Android-Dumps/redmi/gauguin/-/tree/def32b7d48ed98938238903d0ae38802f800d693"
     },
     {
-      "item_id": "redmi/gold@missi-user-15-AP3A.240905.015.A2-OS2.0.211.0.VNQMIXM-release-keys",
+      "item_id": "redmi/gold@missi-user-15-AP3A.240905.015.A2-OS3.0.6.0.VNQMIXM-release-keys",
       "kind": "firmware",
       "metadata": {
-        "branch": "missi-user-15-AP3A.240905.015.A2-OS2.0.211.0.VNQMIXM-release-keys",
-        "commit": "d17222129c090609973d76c23147274084d8edf5",
-        "committed_date": "2026-02-23T13:53:13.000+00:00",
+        "branch": "missi-user-15-AP3A.240905.015.A2-OS3.0.6.0.VNQMIXM-release-keys",
+        "commit": "575b8297eda67b2be37348db87609013193acfa7",
+        "committed_date": "2026-11-24T15:50:37.000+00:00",
         "default_branch": true,
-        "last_activity_at": "2026-02-23T13:33:42.029Z",
+        "last_activity_at": "2026-11-24T15:31:05.146Z",
         "namespace_hint": "redmi",
         "project_hint": "gold",
-        "project_id": 55282548,
+        "project_id": 89404522,
         "project_path": "redmi/gold"
       },
-      "revision": "d17222129c090609973d76c23147274084d8edf5",
-      "url": "https://gitlab.com/Android-Dumps/redmi/gold/-/tree/d17222129c090609973d76c23147274084d8edf5"
-    },
-    {
-      "item_id": "redmi/gold@missi_phone_global-user-14-UP1A.231005.007-V816.0.2.0.UNQMIXM-release-keys",
-      "kind": "firmware",
-      "metadata": {
-        "branch": "missi_phone_global-user-14-UP1A.231005.007-V816.0.2.0.UNQMIXM-release-keys",
-        "commit": "30b835b459d0e16934001f129a1c0f02b17cee89",
-        "committed_date": "2024-02-25T17:37:46.000+00:00",
-        "default_branch": false,
-        "last_activity_at": "2026-02-23T13:33:42.029Z",
-        "namespace_hint": "redmi",
-        "project_hint": "gold",
-        "project_id": 55282548,
-        "project_path": "redmi/gold"
-      },
-      "revision": "30b835b459d0e16934001f129a1c0f02b17cee89",
-      "url": "https://gitlab.com/Android-Dumps/redmi/gold/-/tree/30b835b459d0e16934001f129a1c0f02b17cee89"
+      "revision": "575b8297eda67b2be37348db87609013193acfa7",
+      "url": "https://gitlab.com/Android-Dumps/redmi/gold/-/tree/575b8297eda67b2be37348db87609013193acfa7"
     },
     {
       "item_id": "redmi/ice@missi-user-12-SP1A.210812.016-V13.0.9.0.SGMINXM-release-keys",
@@ -1706,6 +1689,23 @@
       },
       "revision": "2f1f03ee4adc0bb228e780cc7c7e9445df30b07b",
       "url": "https://gitlab.com/Android-Dumps/redmi/tanzanite/-/tree/2f1f03ee4adc0bb228e780cc7c7e9445df30b07b"
+    },
+    {
+      "item_id": "redmi/tornado@missi-user-16-BP2A.250605.031.A3-OS3.0.306.0.WPOMIXM-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "missi-user-16-BP2A.250605.031.A3-OS3.0.306.0.WPOMIXM-release-keys",
+        "commit": "a71c42b66c848a8865192a9ffbeadef26b276f26",
+        "committed_date": "2026-11-24T08:04:01.000+00:00",
+        "default_branch": true,
+        "last_activity_at": "2026-11-24T07:43:03.196Z",
+        "namespace_hint": "redmi",
+        "project_hint": "tornado",
+        "project_id": 89383009,
+        "project_path": "redmi/tornado"
+      },
+      "revision": "a71c42b66c848a8865192a9ffbeadef26b276f26",
+      "url": "https://gitlab.com/Android-Dumps/redmi/tornado/-/tree/a71c42b66c848a8865192a9ffbeadef26b276f26"
     },
     {
       "item_id": "redmi/veux@missi_phoneext4_cn-user-13-TKQ1.220807.001-V14.0.3.0.TLMCNXM-release-keys",
