@@ -5,16 +5,16 @@
   "codename": "mayfly",
   "codename_key": "mayfly",
   "codename_status": "community_reported",
-  "discovered_at": "2026-11-29T12:11:03Z",
+  "discovered_at": "2026-11-30T13:58:09Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "mayfly.yml (blob 1b3c41b96583): codename 'mayfly', name '12S'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-11-29T12:11:05Z",
+      "retrieved_at": "2026-11-30T13:58:09Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/44d793fd83116b8780ea3e07bce0e97d6a546993/_data/devices/mayfly.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/6ce06babab82451351efaa89181d4657fd9e4ae5/_data/devices/mayfly.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -46,9 +46,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "1b3c41b96583e2afd00414a537576418ee8f11fc",
-    "snapshot": "44d793fd83116b8780ea3e07bce0e97d6a546993",
+    "snapshot": "6ce06babab82451351efaa89181d4657fd9e4ae5",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/44d793fd83116b8780ea3e07bce0e97d6a546993/_data/devices/mayfly.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/6ce06babab82451351efaa89181d4657fd9e4ae5/_data/devices/mayfly.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {

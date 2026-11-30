@@ -5,16 +5,16 @@
   "codename": "natrium",
   "codename_key": "natrium",
   "codename_status": "community_reported",
-  "discovered_at": "2026-11-29T12:11:03Z",
+  "discovered_at": "2026-11-30T13:58:09Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "natrium.yml (blob 412c01e87686): codename 'natrium', name 'Mi 5s Plus'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-11-29T12:11:05Z",
+      "retrieved_at": "2026-11-30T13:58:09Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/44d793fd83116b8780ea3e07bce0e97d6a546993/_data/devices/natrium.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/6ce06babab82451351efaa89181d4657fd9e4ae5/_data/devices/natrium.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -44,9 +44,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "412c01e876863477c5bec8b0d6f46278558ade03",
-    "snapshot": "44d793fd83116b8780ea3e07bce0e97d6a546993",
+    "snapshot": "6ce06babab82451351efaa89181d4657fd9e4ae5",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/44d793fd83116b8780ea3e07bce0e97d6a546993/_data/devices/natrium.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/6ce06babab82451351efaa89181d4657fd9e4ae5/_data/devices/natrium.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
