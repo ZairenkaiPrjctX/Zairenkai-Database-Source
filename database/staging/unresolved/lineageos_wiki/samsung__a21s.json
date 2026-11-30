@@ -5,16 +5,16 @@
   "codename": "a21s",
   "codename_key": "a21s",
   "codename_status": "community_reported",
-  "discovered_at": "2026-11-29T12:11:03Z",
+  "discovered_at": "2026-11-30T13:58:09Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "a21s.yml (blob 2c0d434e30e8): codename 'a21s', name 'Galaxy A21s'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-11-29T12:11:05Z",
+      "retrieved_at": "2026-11-30T13:58:09Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/44d793fd83116b8780ea3e07bce0e97d6a546993/_data/devices/a21s.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/6ce06babab82451351efaa89181d4657fd9e4ae5/_data/devices/a21s.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -50,9 +50,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "2c0d434e30e81d71bfe8b5d14de25078e34d858c",
-    "snapshot": "44d793fd83116b8780ea3e07bce0e97d6a546993",
+    "snapshot": "6ce06babab82451351efaa89181d4657fd9e4ae5",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/44d793fd83116b8780ea3e07bce0e97d6a546993/_data/devices/a21s.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/6ce06babab82451351efaa89181d4657fd9e4ae5/_data/devices/a21s.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
