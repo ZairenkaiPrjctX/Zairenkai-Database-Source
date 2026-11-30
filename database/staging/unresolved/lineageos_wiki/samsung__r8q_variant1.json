@@ -5,16 +5,16 @@
   "codename": "r8q",
   "codename_key": "r8q",
   "codename_status": "community_reported",
-  "discovered_at": "2026-11-29T12:11:03Z",
+  "discovered_at": "2026-11-30T13:58:09Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
-      "detail": "r8q_variant1.yml (blob b5b6908eb3e1): codename 'r8q', name 'Galaxy S20 FE (Snapdragon)'",
+      "detail": "r8q_variant1.yml (blob da06be9d6c19): codename 'r8q', name 'Galaxy S20 FE (Snapdragon)'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-11-29T12:11:05Z",
+      "retrieved_at": "2026-11-30T13:58:09Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/44d793fd83116b8780ea3e07bce0e97d6a546993/_data/devices/r8q_variant1.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/6ce06babab82451351efaa89181d4657fd9e4ae5/_data/devices/r8q_variant1.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -46,10 +46,10 @@
   },
   "source": {
     "provider_id": "lineageos_wiki",
-    "revision": "b5b6908eb3e194c7fd27b35f51e115bcf94fb954",
-    "snapshot": "44d793fd83116b8780ea3e07bce0e97d6a546993",
+    "revision": "da06be9d6c19437293a456613cf3c2dfa13c90b4",
+    "snapshot": "6ce06babab82451351efaa89181d4657fd9e4ae5",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/44d793fd83116b8780ea3e07bce0e97d6a546993/_data/devices/r8q_variant1.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/6ce06babab82451351efaa89181d4657fd9e4ae5/_data/devices/r8q_variant1.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {

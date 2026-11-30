@@ -5,16 +5,16 @@
   "codename": "t0lte",
   "codename_key": "t0lte",
   "codename_status": "community_reported",
-  "discovered_at": "2026-11-29T12:11:03Z",
+  "discovered_at": "2026-11-30T13:58:09Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "t0lte.yml (blob 1783d1ef7102): codename 't0lte', name 'Galaxy Note 2 (LTE)'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-11-29T12:11:05Z",
+      "retrieved_at": "2026-11-30T13:58:09Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/44d793fd83116b8780ea3e07bce0e97d6a546993/_data/devices/t0lte.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/6ce06babab82451351efaa89181d4657fd9e4ae5/_data/devices/t0lte.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -49,9 +49,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "1783d1ef7102322519c1ed5a4cc2c1cf3634138c",
-    "snapshot": "44d793fd83116b8780ea3e07bce0e97d6a546993",
+    "snapshot": "6ce06babab82451351efaa89181d4657fd9e4ae5",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/44d793fd83116b8780ea3e07bce0e97d6a546993/_data/devices/t0lte.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/6ce06babab82451351efaa89181d4657fd9e4ae5/_data/devices/t0lte.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
