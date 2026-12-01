@@ -5,16 +5,16 @@
   "codename": "xueying",
   "codename_key": "xueying",
   "codename_status": "community_reported",
-  "discovered_at": "2026-11-30T13:58:09Z",
+  "discovered_at": "2026-12-01T21:30:03Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "xueying.yml (blob 744506921131): codename 'xueying', name 'Open'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-11-30T13:58:09Z",
+      "retrieved_at": "2026-12-01T21:30:04Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/6ce06babab82451351efaa89181d4657fd9e4ae5/_data/devices/xueying.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/40a0d43fc0b5827f14f049f2a39ee338d72b54c9/_data/devices/xueying.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -46,9 +46,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "744506921131f80bba023a1606562eeeb3dbb3dc",
-    "snapshot": "6ce06babab82451351efaa89181d4657fd9e4ae5",
+    "snapshot": "40a0d43fc0b5827f14f049f2a39ee338d72b54c9",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/6ce06babab82451351efaa89181d4657fd9e4ae5/_data/devices/xueying.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/40a0d43fc0b5827f14f049f2a39ee338d72b54c9/_data/devices/xueying.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
