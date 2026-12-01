@@ -5,16 +5,16 @@
   "codename": "Pong",
   "codename_key": "pong",
   "codename_status": "community_reported",
-  "discovered_at": "2026-11-30T13:58:09Z",
+  "discovered_at": "2026-12-01T21:30:03Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "Pong.yml (blob 56a0a26017ea): codename 'Pong', name 'Phone (2)'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-11-30T13:58:09Z",
+      "retrieved_at": "2026-12-01T21:30:04Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/6ce06babab82451351efaa89181d4657fd9e4ae5/_data/devices/Pong.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/40a0d43fc0b5827f14f049f2a39ee338d72b54c9/_data/devices/Pong.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -47,9 +47,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "56a0a26017ea70b347ebea85024850f15c7d1183",
-    "snapshot": "6ce06babab82451351efaa89181d4657fd9e4ae5",
+    "snapshot": "40a0d43fc0b5827f14f049f2a39ee338d72b54c9",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/6ce06babab82451351efaa89181d4657fd9e4ae5/_data/devices/Pong.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/40a0d43fc0b5827f14f049f2a39ee338d72b54c9/_data/devices/Pong.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
