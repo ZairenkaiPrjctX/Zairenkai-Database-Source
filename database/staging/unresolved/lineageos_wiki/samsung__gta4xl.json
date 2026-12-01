@@ -5,16 +5,16 @@
   "codename": "gta4xl",
   "codename_key": "gta4xl",
   "codename_status": "community_reported",
-  "discovered_at": "2026-11-30T13:58:09Z",
+  "discovered_at": "2026-12-01T21:30:03Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "gta4xl.yml (blob a607519a306f): codename 'gta4xl', name 'Galaxy Tab S6 Lite (LTE)'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-11-30T13:58:09Z",
+      "retrieved_at": "2026-12-01T21:30:04Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/6ce06babab82451351efaa89181d4657fd9e4ae5/_data/devices/gta4xl.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/40a0d43fc0b5827f14f049f2a39ee338d72b54c9/_data/devices/gta4xl.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -46,9 +46,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "a607519a306f11c4c789c2022bc20b06af7412bd",
-    "snapshot": "6ce06babab82451351efaa89181d4657fd9e4ae5",
+    "snapshot": "40a0d43fc0b5827f14f049f2a39ee338d72b54c9",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/6ce06babab82451351efaa89181d4657fd9e4ae5/_data/devices/gta4xl.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/40a0d43fc0b5827f14f049f2a39ee338d72b54c9/_data/devices/gta4xl.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
