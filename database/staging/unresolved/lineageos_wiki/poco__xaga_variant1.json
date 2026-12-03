@@ -5,16 +5,16 @@
   "codename": "xaga",
   "codename_key": "xaga",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-01T21:30:03Z",
+  "discovered_at": "2026-12-03T02:38:20Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "xaga_variant1.yml (blob fb4b0886967f): codename 'xaga', name 'POCO X4 GT'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-01T21:30:04Z",
+      "retrieved_at": "2026-12-03T02:38:21Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/40a0d43fc0b5827f14f049f2a39ee338d72b54c9/_data/devices/xaga_variant1.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/8b6c5db1c8a58b8e383ca9423bdc83ae508b302e/_data/devices/xaga_variant1.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -46,9 +46,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "fb4b0886967fefd21304e4aac01508c4d6151be5",
-    "snapshot": "40a0d43fc0b5827f14f049f2a39ee338d72b54c9",
+    "snapshot": "8b6c5db1c8a58b8e383ca9423bdc83ae508b302e",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/40a0d43fc0b5827f14f049f2a39ee338d72b54c9/_data/devices/xaga_variant1.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/8b6c5db1c8a58b8e383ca9423bdc83ae508b302e/_data/devices/xaga_variant1.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
