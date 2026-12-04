@@ -5,16 +5,16 @@
   "codename": "haydn",
   "codename_key": "haydn",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-03T02:38:20Z",
+  "discovered_at": "2026-12-04T04:32:04Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "haydn_variant4.yml (blob c3d7ab13f902): codename 'haydn', name 'Mi 11X Pro'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-03T02:38:21Z",
+      "retrieved_at": "2026-12-04T04:32:05Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/8b6c5db1c8a58b8e383ca9423bdc83ae508b302e/_data/devices/haydn_variant4.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/0c585d86a9f212d0c0c7edd44e514dbd7a9baa9c/_data/devices/haydn_variant4.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -46,9 +46,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "c3d7ab13f90252af2ef6e6f402c642546bfa7fdf",
-    "snapshot": "8b6c5db1c8a58b8e383ca9423bdc83ae508b302e",
+    "snapshot": "0c585d86a9f212d0c0c7edd44e514dbd7a9baa9c",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/8b6c5db1c8a58b8e383ca9423bdc83ae508b302e/_data/devices/haydn_variant4.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/0c585d86a9f212d0c0c7edd44e514dbd7a9baa9c/_data/devices/haydn_variant4.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
