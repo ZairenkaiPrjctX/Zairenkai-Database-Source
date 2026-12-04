@@ -5,16 +5,16 @@
   "codename": "merlinx",
   "codename_key": "merlinx",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-03T02:38:20Z",
+  "discovered_at": "2026-12-04T04:32:04Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "merlinx.yml (blob 52764a563a2e): codename 'merlinx', name 'Redmi Note 9'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-03T02:38:21Z",
+      "retrieved_at": "2026-12-04T04:32:05Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/8b6c5db1c8a58b8e383ca9423bdc83ae508b302e/_data/devices/merlinx.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/0c585d86a9f212d0c0c7edd44e514dbd7a9baa9c/_data/devices/merlinx.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -44,9 +44,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "52764a563a2e1c95a00a344f917aa8160bc2121c",
-    "snapshot": "8b6c5db1c8a58b8e383ca9423bdc83ae508b302e",
+    "snapshot": "0c585d86a9f212d0c0c7edd44e514dbd7a9baa9c",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/8b6c5db1c8a58b8e383ca9423bdc83ae508b302e/_data/devices/merlinx.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/0c585d86a9f212d0c0c7edd44e514dbd7a9baa9c/_data/devices/merlinx.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
