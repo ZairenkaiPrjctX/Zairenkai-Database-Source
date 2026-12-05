@@ -5,16 +5,16 @@
   "codename": "a73xq",
   "codename_key": "a73xq",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-04T04:32:04Z",
+  "discovered_at": "2026-12-05T12:14:23Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "a73xq.yml (blob e3fcdf43fcd1): codename 'a73xq', name 'Galaxy A73 5G'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-04T04:32:05Z",
+      "retrieved_at": "2026-12-05T12:14:24Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/0c585d86a9f212d0c0c7edd44e514dbd7a9baa9c/_data/devices/a73xq.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/a8451988b8096f1268688b6cdbace383dd5bb189/_data/devices/a73xq.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -47,9 +47,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "e3fcdf43fcd1d30314b40f2eea6c515d1d4a9068",
-    "snapshot": "0c585d86a9f212d0c0c7edd44e514dbd7a9baa9c",
+    "snapshot": "a8451988b8096f1268688b6cdbace383dd5bb189",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/0c585d86a9f212d0c0c7edd44e514dbd7a9baa9c/_data/devices/a73xq.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/a8451988b8096f1268688b6cdbace383dd5bb189/_data/devices/a73xq.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
