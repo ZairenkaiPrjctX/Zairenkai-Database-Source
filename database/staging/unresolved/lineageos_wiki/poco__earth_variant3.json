@@ -5,16 +5,16 @@
   "codename": "earth",
   "codename_key": "earth",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-05T12:14:23Z",
+  "discovered_at": "2026-12-06T12:11:44Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "earth_variant3.yml (blob 4abc772ecc4f): codename 'earth', name 'POCO C55'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-05T12:14:24Z",
+      "retrieved_at": "2026-12-06T12:11:45Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/a8451988b8096f1268688b6cdbace383dd5bb189/_data/devices/earth_variant3.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/6cb7216358a7b5837d8d5d46ff746f2f2a5c0ad4/_data/devices/earth_variant3.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -44,9 +44,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "4abc772ecc4f1f6c460a572bca8981b98be39008",
-    "snapshot": "a8451988b8096f1268688b6cdbace383dd5bb189",
+    "snapshot": "6cb7216358a7b5837d8d5d46ff746f2f2a5c0ad4",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/a8451988b8096f1268688b6cdbace383dd5bb189/_data/devices/earth_variant3.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/6cb7216358a7b5837d8d5d46ff746f2f2a5c0ad4/_data/devices/earth_variant3.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {

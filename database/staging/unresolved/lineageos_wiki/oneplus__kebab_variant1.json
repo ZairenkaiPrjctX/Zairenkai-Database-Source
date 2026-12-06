@@ -5,16 +5,16 @@
   "codename": "kebab",
   "codename_key": "kebab",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-05T12:14:23Z",
+  "discovered_at": "2026-12-06T12:11:44Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "kebab_variant1.yml (blob 7a105ff96da9): codename 'kebab', name '8T'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-05T12:14:24Z",
+      "retrieved_at": "2026-12-06T12:11:45Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/a8451988b8096f1268688b6cdbace383dd5bb189/_data/devices/kebab_variant1.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/6cb7216358a7b5837d8d5d46ff746f2f2a5c0ad4/_data/devices/kebab_variant1.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -49,9 +49,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "7a105ff96da98d828d1eb60d63dbc2117e675c1f",
-    "snapshot": "a8451988b8096f1268688b6cdbace383dd5bb189",
+    "snapshot": "6cb7216358a7b5837d8d5d46ff746f2f2a5c0ad4",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/a8451988b8096f1268688b6cdbace383dd5bb189/_data/devices/kebab_variant1.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/6cb7216358a7b5837d8d5d46ff746f2f2a5c0ad4/_data/devices/kebab_variant1.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
