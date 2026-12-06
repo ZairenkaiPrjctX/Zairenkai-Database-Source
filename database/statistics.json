@@ -190,7 +190,7 @@
       "firmware_builds": 0
     }
   },
-  "database_digest": "bf957ea369871e2a9976c35c350e79a83f36b73d0faea4d0f8abf99711f2f862",
+  "database_digest": "5d9ec6ea8b1438c06d48a887716f1e4b652fb498324245e871019c2b5340beed",
   "dependencies_inferred": 0,
   "dependencies_resolved": 0,
   "dependencies_unresolved": 0,
@@ -208,10 +208,10 @@
     "poco": 18,
     "redmi": 68,
     "samsung": 122,
-    "xiaomi": 61
+    "xiaomi": 63
   },
-  "staging_candidates": 365,
-  "staging_unverified": 365,
+  "staging_candidates": 367,
+  "staging_unverified": 367,
   "thermal_config": 0,
   "thermal_hal": 0,
   "unknown": 0,
