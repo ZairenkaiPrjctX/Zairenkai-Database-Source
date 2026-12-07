@@ -5,16 +5,16 @@
   "codename": "capricorn",
   "codename_key": "capricorn",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-06T12:11:44Z",
+  "discovered_at": "2026-12-07T13:48:57Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "capricorn.yml (blob 3ab565a1f033): codename 'capricorn', name 'Mi 5s'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-06T12:11:45Z",
+      "retrieved_at": "2026-12-07T13:48:58Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/6cb7216358a7b5837d8d5d46ff746f2f2a5c0ad4/_data/devices/capricorn.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/4ba85149426ef4f8556cb3f72b93de058671748d/_data/devices/capricorn.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -44,9 +44,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "3ab565a1f033f0b472d364413d1191c1382ca744",
-    "snapshot": "6cb7216358a7b5837d8d5d46ff746f2f2a5c0ad4",
+    "snapshot": "4ba85149426ef4f8556cb3f72b93de058671748d",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/6cb7216358a7b5837d8d5d46ff746f2f2a5c0ad4/_data/devices/capricorn.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/4ba85149426ef4f8556cb3f72b93de058671748d/_data/devices/capricorn.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
