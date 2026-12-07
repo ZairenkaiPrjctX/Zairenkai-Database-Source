@@ -5,16 +5,16 @@
   "codename": "surya",
   "codename_key": "surya",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-06T12:11:44Z",
+  "discovered_at": "2026-12-07T13:48:57Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "surya.yml (blob 77f4767f3660): codename 'surya', name 'POCO X3 NFC'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-06T12:11:45Z",
+      "retrieved_at": "2026-12-07T13:48:58Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/6cb7216358a7b5837d8d5d46ff746f2f2a5c0ad4/_data/devices/surya.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/4ba85149426ef4f8556cb3f72b93de058671748d/_data/devices/surya.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -47,9 +47,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "77f4767f3660a38f1fdc7d388fcb16c9cc330b59",
-    "snapshot": "6cb7216358a7b5837d8d5d46ff746f2f2a5c0ad4",
+    "snapshot": "4ba85149426ef4f8556cb3f72b93de058671748d",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/6cb7216358a7b5837d8d5d46ff746f2f2a5c0ad4/_data/devices/surya.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/4ba85149426ef4f8556cb3f72b93de058671748d/_data/devices/surya.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
