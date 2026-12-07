@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T16:07:57Z",
+  "checked_at": "2026-12-07T16:12:01Z",
   "errors": [],
   "items": [
     {
@@ -289,6 +289,23 @@
       },
       "revision": "f190ccba1c702730d1f2d08539ff7a39e4537fb2",
       "url": "https://gitlab.com/Android-Dumps/samsung/a14xm/-/tree/f190ccba1c702730d1f2d08539ff7a39e4537fb2"
+    },
+    {
+      "item_id": "samsung/a20s@a20sxx-user-11-RP1A.200720.012-A207FXXU5CWH1-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "a20sxx-user-11-RP1A.200720.012-A207FXXU5CWH1-release-keys",
+        "commit": "8f6dabd97a928b7136cdf2c146262c241d7bb16b",
+        "committed_date": "2026-12-07T10:19:52.000+00:00",
+        "default_branch": true,
+        "last_activity_at": "2026-12-07T10:11:09.048Z",
+        "namespace_hint": "samsung",
+        "project_hint": "a20s",
+        "project_id": 89975700,
+        "project_path": "samsung/a20s"
+      },
+      "revision": "8f6dabd97a928b7136cdf2c146262c241d7bb16b",
+      "url": "https://gitlab.com/Android-Dumps/samsung/a20s/-/tree/8f6dabd97a928b7136cdf2c146262c241d7bb16b"
     },
     {
       "item_id": "samsung/a22x@a22xnsxx-user-13-TP1A.220624.014-A226BXXS9DWL1-release-keys",
@@ -1164,8 +1181,8 @@
         "branch": "m11qnsxx-user-11-RP1A.200720.012-M115FXXU3BVA3-release-keys",
         "commit": "2b537bd86fa62337c32607b7d77f1f3c219b8b85",
         "committed_date": "2022-03-11T20:42:53.000+05:30",
-        "default_branch": true,
-        "last_activity_at": "2022-03-11T15:08:55.364Z",
+        "default_branch": false,
+        "last_activity_at": "2026-12-07T10:07:37.242Z",
         "namespace_hint": "samsung",
         "project_hint": "m11q",
         "project_id": 34414566,
@@ -1173,6 +1190,23 @@
       },
       "revision": "2b537bd86fa62337c32607b7d77f1f3c219b8b85",
       "url": "https://gitlab.com/Android-Dumps/samsung/m11q/-/tree/2b537bd86fa62337c32607b7d77f1f3c219b8b85"
+    },
+    {
+      "item_id": "samsung/m11q@m11qnsxx-user-11-RP1A.200720.012-M115FXXU3BVD1-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "m11qnsxx-user-11-RP1A.200720.012-M115FXXU3BVD1-release-keys",
+        "commit": "16a10cf6e1dd2aa861d27d8d91dd9770076aed91",
+        "committed_date": "2026-12-07T10:16:11.000+00:00",
+        "default_branch": true,
+        "last_activity_at": "2026-12-07T10:07:37.242Z",
+        "namespace_hint": "samsung",
+        "project_hint": "m11q",
+        "project_id": 34414566,
+        "project_path": "samsung/m11q"
+      },
+      "revision": "16a10cf6e1dd2aa861d27d8d91dd9770076aed91",
+      "url": "https://gitlab.com/Android-Dumps/samsung/m11q/-/tree/16a10cf6e1dd2aa861d27d8d91dd9770076aed91"
     },
     {
       "item_id": "samsung/m14x@m14xins-user-13-TP1A.220624.014-E146BXXU1AWB5-release-keys",

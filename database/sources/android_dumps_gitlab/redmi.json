@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T16:07:57Z",
+  "checked_at": "2026-12-07T16:12:01Z",
   "errors": [],
   "items": [
     {
@@ -552,38 +552,21 @@
       "url": "https://gitlab.com/Android-Dumps/redmi/earth/-/tree/e54d1b7adfdfa791b551d24bf670a498da0fcf59"
     },
     {
-      "item_id": "redmi/emerald@missi-user-15-AP3A.240905.015.A2-OS2.0.208.0.VNFMIXM-release-keys",
+      "item_id": "redmi/emerald@missi-user-17-CP2A.260605.016-OS4.0.1.0.XFOMIXM-release-keys",
       "kind": "firmware",
       "metadata": {
-        "branch": "missi-user-15-AP3A.240905.015.A2-OS2.0.208.0.VNFMIXM-release-keys",
-        "commit": "8f6640dfc30a2bb52132ad2cd6b641d127844db1",
-        "committed_date": "2026-09-03T18:10:24.000+00:00",
+        "branch": "missi-user-17-CP2A.260605.016-OS4.0.1.0.XFOMIXM-release-keys",
+        "commit": "ec02048da61512ffd6458bcd02ce4a677d7e6ff0",
+        "committed_date": "2026-12-07T15:46:53.000+00:00",
         "default_branch": true,
-        "last_activity_at": "2026-09-03T17:56:00.409Z",
+        "last_activity_at": "2026-12-07T15:26:50.031Z",
         "namespace_hint": "redmi",
         "project_hint": "emerald",
-        "project_id": 85887801,
+        "project_id": 89991146,
         "project_path": "redmi/emerald"
       },
-      "revision": "8f6640dfc30a2bb52132ad2cd6b641d127844db1",
-      "url": "https://gitlab.com/Android-Dumps/redmi/emerald/-/tree/8f6640dfc30a2bb52132ad2cd6b641d127844db1"
-    },
-    {
-      "item_id": "redmi/emerald@missi-user-16-BP2A.250605.031.A3-OS3.0.304.0.WNFMIXM-release-keys",
-      "kind": "firmware",
-      "metadata": {
-        "branch": "missi-user-16-BP2A.250605.031.A3-OS3.0.304.0.WNFMIXM-release-keys",
-        "commit": "04e16bde9d8d7561647699d6413f12ba3a3f171b",
-        "committed_date": "2026-08-29T20:16:38.000+00:00",
-        "default_branch": false,
-        "last_activity_at": "2026-09-03T17:56:00.409Z",
-        "namespace_hint": "redmi",
-        "project_hint": "emerald",
-        "project_id": 85887801,
-        "project_path": "redmi/emerald"
-      },
-      "revision": "04e16bde9d8d7561647699d6413f12ba3a3f171b",
-      "url": "https://gitlab.com/Android-Dumps/redmi/emerald/-/tree/04e16bde9d8d7561647699d6413f12ba3a3f171b"
+      "revision": "ec02048da61512ffd6458bcd02ce4a677d7e6ff0",
+      "url": "https://gitlab.com/Android-Dumps/redmi/emerald/-/tree/ec02048da61512ffd6458bcd02ce4a677d7e6ff0"
     },
     {
       "item_id": "redmi/eos@selene-user-11-RP1A.200720.011-V12.5.26.0.RKUEUXM-release-keys",
@@ -1232,57 +1215,6 @@
       "url": "https://gitlab.com/Android-Dumps/redmi/munch/-/tree/ffbda3355ec97e608c79875e1081c1c68b6f0ce7"
     },
     {
-      "item_id": "redmi/opal@missi_phoneext4_eea-user-13-TP1A.220624.014-V816.0.18.0.TGLEUVF-release-keys",
-      "kind": "firmware",
-      "metadata": {
-        "branch": "missi_phoneext4_eea-user-13-TP1A.220624.014-V816.0.18.0.TGLEUVF-release-keys",
-        "commit": "13f98ecb0780c6a539f80c10a581b9f25ef93c96",
-        "committed_date": "2026-10-14T16:31:02.000+00:00",
-        "default_branch": true,
-        "last_activity_at": "2026-10-18T11:31:27.927Z",
-        "namespace_hint": "redmi",
-        "project_hint": "opal",
-        "project_id": 84940566,
-        "project_path": "redmi/opal"
-      },
-      "revision": "13f98ecb0780c6a539f80c10a581b9f25ef93c96",
-      "url": "https://gitlab.com/Android-Dumps/redmi/opal/-/tree/13f98ecb0780c6a539f80c10a581b9f25ef93c96"
-    },
-    {
-      "item_id": "redmi/opal@missi_phoneext4_eea-user-13-TP1A.220624.014-V816.0.4.0.TGLEUXM-release-keys",
-      "kind": "firmware",
-      "metadata": {
-        "branch": "missi_phoneext4_eea-user-13-TP1A.220624.014-V816.0.4.0.TGLEUXM-release-keys",
-        "commit": "eac7661d783e7830219dc49b502fb0dec0e8c5e0",
-        "committed_date": "2026-07-29T19:39:29.000+00:00",
-        "default_branch": false,
-        "last_activity_at": "2026-10-18T11:31:27.927Z",
-        "namespace_hint": "redmi",
-        "project_hint": "opal",
-        "project_id": 84940566,
-        "project_path": "redmi/opal"
-      },
-      "revision": "eac7661d783e7830219dc49b502fb0dec0e8c5e0",
-      "url": "https://gitlab.com/Android-Dumps/redmi/opal/-/tree/eac7661d783e7830219dc49b502fb0dec0e8c5e0"
-    },
-    {
-      "item_id": "redmi/opal@missi_phoneext4_global-user-13-TP1A.220624.014-V816.0.1.0.TGLMIXM-release-keys",
-      "kind": "firmware",
-      "metadata": {
-        "branch": "missi_phoneext4_global-user-13-TP1A.220624.014-V816.0.1.0.TGLMIXM-release-keys",
-        "commit": "676ca63db64d613e0cf60c83cb2360a90bf0ae83",
-        "committed_date": "2026-10-18T11:43:10.000+00:00",
-        "default_branch": false,
-        "last_activity_at": "2026-10-18T11:31:27.927Z",
-        "namespace_hint": "redmi",
-        "project_hint": "opal",
-        "project_id": 84940566,
-        "project_path": "redmi/opal"
-      },
-      "revision": "676ca63db64d613e0cf60c83cb2360a90bf0ae83",
-      "url": "https://gitlab.com/Android-Dumps/redmi/opal/-/tree/676ca63db64d613e0cf60c83cb2360a90bf0ae83"
-    },
-    {
       "item_id": "redmi/phoenix@V13.0.1.0.SGHCNXM",
       "kind": "firmware",
       "metadata": {
@@ -1334,38 +1266,21 @@
       "url": "https://gitlab.com/Android-Dumps/redmi/rock/-/tree/c8013e4ddea45e96e55a7d7cb13268368bc7f947"
     },
     {
-      "item_id": "redmi/rodin@missi-user-17-CP2A.260605.016-17OS4.0.261106.221205520.MTPECN.S-release-keys",
+      "item_id": "redmi/rodin@missi-user-17-CP2A.260605.016-17OS4.0.261122.195147526.MTPECN.S-release-keys",
       "kind": "firmware",
       "metadata": {
-        "branch": "missi-user-17-CP2A.260605.016-17OS4.0.261106.221205520.MTPECN.S-release-keys",
-        "commit": "9a1f3c696f69d55f92c23b984ab725e9a97fee9e",
-        "committed_date": "2026-11-11T15:10:54.000+00:00",
+        "branch": "missi-user-17-CP2A.260605.016-17OS4.0.261122.195147526.MTPECN.S-release-keys",
+        "commit": "259c92a500b5ce312e8585c8799dbf230c90f7f6",
+        "committed_date": "2026-12-07T15:16:52.000+00:00",
         "default_branch": true,
-        "last_activity_at": "2026-11-11T14:47:43.540Z",
+        "last_activity_at": "2026-12-07T14:54:27.007Z",
         "namespace_hint": "redmi",
         "project_hint": "rodin",
-        "project_id": 81214423,
+        "project_id": 89989452,
         "project_path": "redmi/rodin"
       },
-      "revision": "9a1f3c696f69d55f92c23b984ab725e9a97fee9e",
-      "url": "https://gitlab.com/Android-Dumps/redmi/rodin/-/tree/9a1f3c696f69d55f92c23b984ab725e9a97fee9e"
-    },
-    {
-      "item_id": "redmi/rodin@missi_rodin-userdebug-15-AP3A.240905.015.A2-241205.3.VOJCNXM.FACTORY-test-keys",
-      "kind": "firmware",
-      "metadata": {
-        "branch": "missi_rodin-userdebug-15-AP3A.240905.015.A2-241205.3.VOJCNXM.FACTORY-test-keys",
-        "commit": "d17bc73a7f85a9fb2be0dba581e3f266c84c9cfd",
-        "committed_date": "2026-04-11T11:21:12.000+00:00",
-        "default_branch": false,
-        "last_activity_at": "2026-11-11T14:47:43.540Z",
-        "namespace_hint": "redmi",
-        "project_hint": "rodin",
-        "project_id": 81214423,
-        "project_path": "redmi/rodin"
-      },
-      "revision": "d17bc73a7f85a9fb2be0dba581e3f266c84c9cfd",
-      "url": "https://gitlab.com/Android-Dumps/redmi/rodin/-/tree/d17bc73a7f85a9fb2be0dba581e3f266c84c9cfd"
+      "revision": "259c92a500b5ce312e8585c8799dbf230c90f7f6",
+      "url": "https://gitlab.com/Android-Dumps/redmi/rodin/-/tree/259c92a500b5ce312e8585c8799dbf230c90f7f6"
     },
     {
       "item_id": "redmi/rosemary@missi_phoneext4_global-user-13-TP1A.220624.014-V14.0.10.0.TFFMIXM-release-keys",

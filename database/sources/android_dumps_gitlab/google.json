@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-10-19T03:41:19Z",
+  "checked_at": "2026-12-07T16:12:01Z",
   "errors": [],
   "items": [
     {
@@ -86,6 +86,23 @@
       },
       "revision": "1228599f98b375349130a424658b560803167cf5",
       "url": "https://gitlab.com/Android-Dumps/google/coral/-/tree/1228599f98b375349130a424658b560803167cf5"
+    },
+    {
+      "item_id": "google/kodiak@generic_system_google-user-17-CP4A.261205.008.B2-16937301-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "generic_system_google-user-17-CP4A.261205.008.B2-16937301-release-keys",
+        "commit": "b3b6db611d3e90a76d24b91bf9a092caa0d89c49",
+        "committed_date": "2026-12-03T07:34:28.000+00:00",
+        "default_branch": true,
+        "last_activity_at": "2026-12-03T07:21:47.377Z",
+        "namespace_hint": "google",
+        "project_hint": "kodiak",
+        "project_id": 89808342,
+        "project_path": "google/kodiak"
+      },
+      "revision": "b3b6db611d3e90a76d24b91bf9a092caa0d89c49",
+      "url": "https://gitlab.com/Android-Dumps/google/kodiak/-/tree/b3b6db611d3e90a76d24b91bf9a092caa0d89c49"
     },
     {
       "item_id": "google/lynx@lynx-user-13-TQ2B.230505.005.A1-9808202-release-keys",
@@ -341,6 +358,23 @@
       },
       "revision": "252c35161f17cee2ae12b17b2f81952a6ec9ab23",
       "url": "https://gitlab.com/Android-Dumps/google/sargo/-/tree/252c35161f17cee2ae12b17b2f81952a6ec9ab23"
+    },
+    {
+      "item_id": "google/shiba@generic_system_google-user-17-CP4A.261205.008.B2-16937301-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "generic_system_google-user-17-CP4A.261205.008.B2-16937301-release-keys",
+        "commit": "223657ce867e0b6319022910087a626af179908f",
+        "committed_date": "2026-12-06T19:40:47.000+00:00",
+        "default_branch": true,
+        "last_activity_at": "2026-12-06T19:29:52.487Z",
+        "namespace_hint": "google",
+        "project_hint": "shiba",
+        "project_id": 89950075,
+        "project_path": "google/shiba"
+      },
+      "revision": "223657ce867e0b6319022910087a626af179908f",
+      "url": "https://gitlab.com/Android-Dumps/google/shiba/-/tree/223657ce867e0b6319022910087a626af179908f"
     },
     {
       "item_id": "google/sunfish@sunfish-user-12-SP2A.220505.002-8353555-release-keys",
