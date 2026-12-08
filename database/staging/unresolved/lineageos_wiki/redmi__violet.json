@@ -5,16 +5,16 @@
   "codename": "violet",
   "codename_key": "violet",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-07T13:48:57Z",
+  "discovered_at": "2026-12-08T14:39:49Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "violet.yml (blob 82aa55fce766): codename 'violet', name 'Redmi Note 7 Pro'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-07T13:48:58Z",
+      "retrieved_at": "2026-12-08T14:39:51Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/4ba85149426ef4f8556cb3f72b93de058671748d/_data/devices/violet.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/df0f7e26bd9e06f2959e59814eadeb7f23af2106/_data/devices/violet.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -47,9 +47,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "82aa55fce766908c2b059e00a8d99e513a60c67b",
-    "snapshot": "4ba85149426ef4f8556cb3f72b93de058671748d",
+    "snapshot": "df0f7e26bd9e06f2959e59814eadeb7f23af2106",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/4ba85149426ef4f8556cb3f72b93de058671748d/_data/devices/violet.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/df0f7e26bd9e06f2959e59814eadeb7f23af2106/_data/devices/violet.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
