@@ -5,16 +5,16 @@
   "codename": "ms013g",
   "codename_key": "ms013g",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-08T14:39:49Z",
+  "discovered_at": "2026-12-09T16:59:16Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "ms013g.yml (blob eb30247643a2): codename 'ms013g', name 'Galaxy Grand 2 Duos'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-08T14:39:51Z",
+      "retrieved_at": "2026-12-09T16:59:17Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/df0f7e26bd9e06f2959e59814eadeb7f23af2106/_data/devices/ms013g.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/a8f52f759ad51b7d2df79bca05fe415e2d187db8/_data/devices/ms013g.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -46,9 +46,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "eb30247643a20980e499aaf8c774593903ddd5ee",
-    "snapshot": "df0f7e26bd9e06f2959e59814eadeb7f23af2106",
+    "snapshot": "a8f52f759ad51b7d2df79bca05fe415e2d187db8",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/df0f7e26bd9e06f2959e59814eadeb7f23af2106/_data/devices/ms013g.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/a8f52f759ad51b7d2df79bca05fe415e2d187db8/_data/devices/ms013g.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
