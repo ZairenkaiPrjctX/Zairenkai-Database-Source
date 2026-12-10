@@ -5,16 +5,16 @@
   "codename": "dipper",
   "codename_key": "dipper",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-09T16:59:16Z",
+  "discovered_at": "2026-12-10T18:32:47Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "dipper.yml (blob 33b5fc35cfb7): codename 'dipper', name 'Mi 8'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-09T16:59:17Z",
+      "retrieved_at": "2026-12-10T18:32:48Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/a8f52f759ad51b7d2df79bca05fe415e2d187db8/_data/devices/dipper.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/bac9fea1d5304d7d59a533c9ece2bbd3a07d37e0/_data/devices/dipper.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -44,9 +44,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "33b5fc35cfb73b1e3ae97b18ff39e7713b24ca48",
-    "snapshot": "a8f52f759ad51b7d2df79bca05fe415e2d187db8",
+    "snapshot": "bac9fea1d5304d7d59a533c9ece2bbd3a07d37e0",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/a8f52f759ad51b7d2df79bca05fe415e2d187db8/_data/devices/dipper.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/bac9fea1d5304d7d59a533c9ece2bbd3a07d37e0/_data/devices/dipper.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
