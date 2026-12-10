@@ -5,16 +5,16 @@
   "codename": "a52q",
   "codename_key": "a52q",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-09T16:59:16Z",
+  "discovered_at": "2026-12-10T18:32:47Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "a52q.yml (blob 07202ac4e4dc): codename 'a52q', name 'Galaxy A52 4G'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-09T16:59:17Z",
+      "retrieved_at": "2026-12-10T18:32:48Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/a8f52f759ad51b7d2df79bca05fe415e2d187db8/_data/devices/a52q.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/bac9fea1d5304d7d59a533c9ece2bbd3a07d37e0/_data/devices/a52q.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -49,9 +49,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "07202ac4e4dc21b39c196cea3b1944350f5d3981",
-    "snapshot": "a8f52f759ad51b7d2df79bca05fe415e2d187db8",
+    "snapshot": "bac9fea1d5304d7d59a533c9ece2bbd3a07d37e0",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/a8f52f759ad51b7d2df79bca05fe415e2d187db8/_data/devices/a52q.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/bac9fea1d5304d7d59a533c9ece2bbd3a07d37e0/_data/devices/a52q.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
