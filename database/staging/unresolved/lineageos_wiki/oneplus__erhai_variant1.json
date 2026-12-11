@@ -5,16 +5,16 @@
   "codename": "erhai",
   "codename_key": "erhai",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-10T18:32:47Z",
+  "discovered_at": "2026-12-11T19:49:50Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "erhai_variant1.yml (blob 50690e6d185d): codename 'erhai', name 'Pad 2 Pro'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-10T18:32:48Z",
+      "retrieved_at": "2026-12-11T19:49:52Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/bac9fea1d5304d7d59a533c9ece2bbd3a07d37e0/_data/devices/erhai_variant1.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/a8d767209dc14d0bc30af5be19b1af311d01158e/_data/devices/erhai_variant1.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -46,9 +46,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "50690e6d185df8739f20f3345ddad0cd5dac46db",
-    "snapshot": "bac9fea1d5304d7d59a533c9ece2bbd3a07d37e0",
+    "snapshot": "a8d767209dc14d0bc30af5be19b1af311d01158e",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/bac9fea1d5304d7d59a533c9ece2bbd3a07d37e0/_data/devices/erhai_variant1.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/a8d767209dc14d0bc30af5be19b1af311d01158e/_data/devices/erhai_variant1.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
