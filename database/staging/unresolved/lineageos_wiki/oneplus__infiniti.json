@@ -5,16 +5,16 @@
   "codename": "infiniti",
   "codename_key": "infiniti",
   "codename_status": "community_reported",
-  "discovered_at": "2026-10-29T10:10:31Z",
+  "discovered_at": "2026-12-11T19:49:50Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
-      "detail": "infiniti.yml (blob 27c09840e40a): codename 'infiniti', name '15'",
+      "detail": "infiniti.yml (blob 4b954a757b4e): codename 'infiniti', name '15'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-10-29T10:10:33Z",
+      "retrieved_at": "2026-12-11T19:49:52Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/cb91ae11e9d394bcba168d748ed5d339edc67b84/_data/devices/infiniti.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/a8d767209dc14d0bc30af5be19b1af311d01158e/_data/devices/infiniti.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -48,10 +48,10 @@
   },
   "source": {
     "provider_id": "lineageos_wiki",
-    "revision": "27c09840e40a2b0d512e1d97cc10b6bc220f108d",
-    "snapshot": "cb91ae11e9d394bcba168d748ed5d339edc67b84",
+    "revision": "4b954a757b4ea7f36a90c1825423b545f1f68599",
+    "snapshot": "a8d767209dc14d0bc30af5be19b1af311d01158e",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/cb91ae11e9d394bcba168d748ed5d339edc67b84/_data/devices/infiniti.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/a8d767209dc14d0bc30af5be19b1af311d01158e/_data/devices/infiniti.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
