@@ -5,16 +5,16 @@
   "codename": "lentislte",
   "codename_key": "lentislte",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-11T19:49:50Z",
+  "discovered_at": "2026-12-12T18:31:42Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "lentislte.yml (blob 03ee1df3333a): codename 'lentislte', name 'Galaxy S5 LTE-A'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-11T19:49:52Z",
+      "retrieved_at": "2026-12-12T18:31:43Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/a8d767209dc14d0bc30af5be19b1af311d01158e/_data/devices/lentislte.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/72217e0b609729e13998711d86eb48efdcf75859/_data/devices/lentislte.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -48,9 +48,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "03ee1df3333ac42c044ac7c980ca52ca506122d6",
-    "snapshot": "a8d767209dc14d0bc30af5be19b1af311d01158e",
+    "snapshot": "72217e0b609729e13998711d86eb48efdcf75859",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/a8d767209dc14d0bc30af5be19b1af311d01158e/_data/devices/lentislte.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/72217e0b609729e13998711d86eb48efdcf75859/_data/devices/lentislte.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
