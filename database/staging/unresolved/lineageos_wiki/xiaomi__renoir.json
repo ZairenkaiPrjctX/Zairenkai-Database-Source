@@ -5,16 +5,16 @@
   "codename": "renoir",
   "codename_key": "renoir",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-12T18:31:42Z",
+  "discovered_at": "2026-12-13T17:59:30Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
-      "detail": "renoir.yml (blob ef643093a051): codename 'renoir', name 'Mi 11 Lite 5G'",
+      "detail": "renoir.yml (blob 4a1ed3dac776): codename 'renoir', name 'Mi 11 Lite 5G'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-12T18:31:43Z",
+      "retrieved_at": "2026-12-13T17:59:31Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/72217e0b609729e13998711d86eb48efdcf75859/_data/devices/renoir.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/b9e107e0f36d28c6f430c188121f18f16fb8a747/_data/devices/renoir.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -47,10 +47,10 @@
   },
   "source": {
     "provider_id": "lineageos_wiki",
-    "revision": "ef643093a05174caf78d20701f741ddd59bcc65d",
-    "snapshot": "72217e0b609729e13998711d86eb48efdcf75859",
+    "revision": "4a1ed3dac776faa4dd9c30c8120b25c9a96414b0",
+    "snapshot": "b9e107e0f36d28c6f430c188121f18f16fb8a747",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/72217e0b609729e13998711d86eb48efdcf75859/_data/devices/renoir.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/b9e107e0f36d28c6f430c188121f18f16fb8a747/_data/devices/renoir.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {

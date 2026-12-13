@@ -190,7 +190,7 @@
       "firmware_builds": 0
     }
   },
-  "database_digest": "b784e65e89b6aa7b84589c3aeb9284fdb14e07c3675b685f873107a6a3a66940",
+  "database_digest": "be93b5669e50622d95dd7864f8283e53ea3a22f2a366e5751c61e5fdc4210839",
   "dependencies_inferred": 0,
   "dependencies_resolved": 0,
   "dependencies_unresolved": 0,
@@ -202,7 +202,7 @@
   "power_hal": 0,
   "schema_version": "1.0",
   "staging_by_brand": {
-    "google_pixel": 36,
+    "google_pixel": 37,
     "nothing": 2,
     "oneplus": 58,
     "poco": 18,
@@ -210,8 +210,8 @@
     "samsung": 122,
     "xiaomi": 66
   },
-  "staging_candidates": 372,
-  "staging_unverified": 372,
+  "staging_candidates": 373,
+  "staging_unverified": 373,
   "thermal_config": 0,
   "thermal_hal": 0,
   "unknown": 0,
