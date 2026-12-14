@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T16:12:01Z",
+  "checked_at": "2026-12-14T21:31:22Z",
   "errors": [],
   "items": [
     {
@@ -85,6 +85,23 @@
       },
       "revision": "ba37eec3352a88011c6b77fbb860939bace83e56",
       "url": "https://gitlab.com/Android-Dumps/samsung/a02/-/tree/ba37eec3352a88011c6b77fbb860939bace83e56"
+    },
+    {
+      "item_id": "samsung/a02q@a02qdd-user-11-RP1A.200720.012-E025FXXS2BVF1-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "a02qdd-user-11-RP1A.200720.012-E025FXXS2BVF1-release-keys",
+        "commit": "f434b7411608ca99f780829f0063fd12e22e9450",
+        "committed_date": "2026-12-09T03:25:00.000+00:00",
+        "default_branch": true,
+        "last_activity_at": "2026-12-09T03:17:01.312Z",
+        "namespace_hint": "samsung",
+        "project_hint": "a02q",
+        "project_id": 90065392,
+        "project_path": "samsung/a02q"
+      },
+      "revision": "f434b7411608ca99f780829f0063fd12e22e9450",
+      "url": "https://gitlab.com/Android-Dumps/samsung/a02q/-/tree/f434b7411608ca99f780829f0063fd12e22e9450"
     },
     {
       "item_id": "samsung/a04e@a04exx-user-14-UP1A.231005.007-A042FXXSFEZB8-release-keys",

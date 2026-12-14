@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T16:12:01Z",
+  "checked_at": "2026-12-14T21:31:22Z",
   "errors": [],
   "items": [
     {
@@ -756,6 +756,23 @@
       "url": "https://gitlab.com/Android-Dumps/redmi/galahad/-/tree/51ce24f140a4bf8b067ffc749927639649b94b9b"
     },
     {
+      "item_id": "redmi/garnet@missi-user-16-BP2A.250605.031.A3-OS3.0.306.0.WNRCNXM-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "missi-user-16-BP2A.250605.031.A3-OS3.0.306.0.WNRCNXM-release-keys",
+        "commit": "2f2c882ac9086e4626193418ec4dfbfe1cabe801",
+        "committed_date": "2026-12-12T03:55:36.000+00:00",
+        "default_branch": true,
+        "last_activity_at": "2026-12-12T03:26:01.517Z",
+        "namespace_hint": "redmi",
+        "project_hint": "garnet",
+        "project_id": 90220796,
+        "project_path": "redmi/garnet"
+      },
+      "revision": "2f2c882ac9086e4626193418ec4dfbfe1cabe801",
+      "url": "https://gitlab.com/Android-Dumps/redmi/garnet/-/tree/2f2c882ac9086e4626193418ec4dfbfe1cabe801"
+    },
+    {
       "item_id": "redmi/gauguin@V14.0.2.0.SJSCNXM",
       "kind": "firmware",
       "metadata": {
@@ -1162,6 +1179,23 @@
       },
       "revision": "7d0aab750dc2dac28f546ae5af7dfda5b86b7ad7",
       "url": "https://gitlab.com/Android-Dumps/redmi/miatoll/-/tree/7d0aab750dc2dac28f546ae5af7dfda5b86b7ad7"
+    },
+    {
+      "item_id": "redmi/mist@missi-user-16-BP2A.250605.031.A3-OS3.0.304.0.WPUMIXM-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "missi-user-16-BP2A.250605.031.A3-OS3.0.304.0.WPUMIXM-release-keys",
+        "commit": "6efb63f1858d4902fb18558e7743b97f6e0c3082",
+        "committed_date": "2026-12-12T03:35:58.000+00:00",
+        "default_branch": true,
+        "last_activity_at": "2026-12-12T03:19:01.727Z",
+        "namespace_hint": "redmi",
+        "project_hint": "mist",
+        "project_id": 90220705,
+        "project_path": "redmi/mist"
+      },
+      "revision": "6efb63f1858d4902fb18558e7743b97f6e0c3082",
+      "url": "https://gitlab.com/Android-Dumps/redmi/mist/-/tree/6efb63f1858d4902fb18558e7743b97f6e0c3082"
     },
     {
       "item_id": "redmi/mivendor@missi_phone_global-user-13-TKQ1.221114.001-V14.0.1.0.TMGMIXM-release-keys",
@@ -1613,7 +1647,7 @@
         "commit": "a71c42b66c848a8865192a9ffbeadef26b276f26",
         "committed_date": "2026-11-24T08:04:01.000+00:00",
         "default_branch": true,
-        "last_activity_at": "2026-11-24T07:43:03.196Z",
+        "last_activity_at": "2026-12-09T06:15:57.156Z",
         "namespace_hint": "redmi",
         "project_hint": "tornado",
         "project_id": 89383009,
@@ -1621,6 +1655,23 @@
       },
       "revision": "a71c42b66c848a8865192a9ffbeadef26b276f26",
       "url": "https://gitlab.com/Android-Dumps/redmi/tornado/-/tree/a71c42b66c848a8865192a9ffbeadef26b276f26"
+    },
+    {
+      "item_id": "redmi/tornado@missi-user-17-CP2A.260605.016-17OS4.0.261118.222007263.MTPEGL.S-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "missi-user-17-CP2A.260605.016-17OS4.0.261118.222007263.MTPEGL.S-release-keys",
+        "commit": "1e3d8ad1c04dc0bf302e3d09d439bf76de5339bd",
+        "committed_date": "2026-12-09T06:29:07.000+00:00",
+        "default_branch": false,
+        "last_activity_at": "2026-12-09T06:15:57.156Z",
+        "namespace_hint": "redmi",
+        "project_hint": "tornado",
+        "project_id": 89383009,
+        "project_path": "redmi/tornado"
+      },
+      "revision": "1e3d8ad1c04dc0bf302e3d09d439bf76de5339bd",
+      "url": "https://gitlab.com/Android-Dumps/redmi/tornado/-/tree/1e3d8ad1c04dc0bf302e3d09d439bf76de5339bd"
     },
     {
       "item_id": "redmi/veux@missi_phoneext4_cn-user-13-TKQ1.220807.001-V14.0.3.0.TLMCNXM-release-keys",
