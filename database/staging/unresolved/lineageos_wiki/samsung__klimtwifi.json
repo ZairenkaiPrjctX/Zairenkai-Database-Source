@@ -5,16 +5,16 @@
   "codename": "klimtwifi",
   "codename_key": "klimtwifi",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-14T19:38:01Z",
+  "discovered_at": "2026-12-15T23:26:27Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "klimtwifi.yml (blob 18efbe4ba4f5): codename 'klimtwifi', name 'Galaxy Tab S 8.4 Wi-Fi'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-14T19:38:02Z",
+      "retrieved_at": "2026-12-15T23:26:28Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/3218135e07cc77a6567dd4f7fab0f27b9a10af5b/_data/devices/klimtwifi.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/8643d27d9ae9a9121baece0695db6f85ba21e8b1/_data/devices/klimtwifi.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -46,9 +46,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "18efbe4ba4f5bc2762c8904f541840135a2e8a38",
-    "snapshot": "3218135e07cc77a6567dd4f7fab0f27b9a10af5b",
+    "snapshot": "8643d27d9ae9a9121baece0695db6f85ba21e8b1",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/3218135e07cc77a6567dd4f7fab0f27b9a10af5b/_data/devices/klimtwifi.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/8643d27d9ae9a9121baece0695db6f85ba21e8b1/_data/devices/klimtwifi.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
