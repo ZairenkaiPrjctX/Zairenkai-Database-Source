@@ -5,16 +5,16 @@
   "codename": "a5y17lte",
   "codename_key": "a5y17lte",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-14T19:38:01Z",
+  "discovered_at": "2026-12-15T23:26:27Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "a5y17lte.yml (blob f270f02034d7): codename 'a5y17lte', name 'Galaxy A5 (2017)'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-14T19:38:02Z",
+      "retrieved_at": "2026-12-15T23:26:28Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/3218135e07cc77a6567dd4f7fab0f27b9a10af5b/_data/devices/a5y17lte.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/8643d27d9ae9a9121baece0695db6f85ba21e8b1/_data/devices/a5y17lte.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -51,9 +51,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "f270f02034d71fb7938477d0e11ca49eb3cacaee",
-    "snapshot": "3218135e07cc77a6567dd4f7fab0f27b9a10af5b",
+    "snapshot": "8643d27d9ae9a9121baece0695db6f85ba21e8b1",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/3218135e07cc77a6567dd4f7fab0f27b9a10af5b/_data/devices/a5y17lte.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/8643d27d9ae9a9121baece0695db6f85ba21e8b1/_data/devices/a5y17lte.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
