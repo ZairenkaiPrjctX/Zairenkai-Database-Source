@@ -5,16 +5,16 @@
   "codename": "hltekor",
   "codename_key": "hltekor",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-14T19:38:01Z",
+  "discovered_at": "2026-12-15T23:26:27Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "hltekor.yml (blob 9d3568228069): codename 'hltekor', name 'Galaxy Note 3 LTE (N900K/L/S)'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-14T19:38:02Z",
+      "retrieved_at": "2026-12-15T23:26:28Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/3218135e07cc77a6567dd4f7fab0f27b9a10af5b/_data/devices/hltekor.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/8643d27d9ae9a9121baece0695db6f85ba21e8b1/_data/devices/hltekor.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -48,9 +48,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "9d35682280693f5a136e480947d89757051a91b4",
-    "snapshot": "3218135e07cc77a6567dd4f7fab0f27b9a10af5b",
+    "snapshot": "8643d27d9ae9a9121baece0695db6f85ba21e8b1",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/3218135e07cc77a6567dd4f7fab0f27b9a10af5b/_data/devices/hltekor.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/8643d27d9ae9a9121baece0695db6f85ba21e8b1/_data/devices/hltekor.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
