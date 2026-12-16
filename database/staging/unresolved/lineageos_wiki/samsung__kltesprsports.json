@@ -5,14 +5,14 @@
   "codename": "kltesprsports",
   "codename_key": "kltesprsports",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-15T23:26:27Z",
+  "discovered_at": "2026-12-16T14:35:17Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "kltesprsports.yml (blob 77e4b91b5831): codename 'kltesprsports', name 'Galaxy S5 Sport'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-15T23:26:28Z",
+      "retrieved_at": "2026-12-16T14:35:18Z",
       "source": "lineageos_wiki",
       "url": "https://github.com/LineageOS/lineage_wiki/blob/8643d27d9ae9a9121baece0695db6f85ba21e8b1/_data/devices/kltesprsports.yml"
     }
