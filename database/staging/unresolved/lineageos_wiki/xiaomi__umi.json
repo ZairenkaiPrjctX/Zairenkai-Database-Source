@@ -5,16 +5,16 @@
   "codename": "umi",
   "codename_key": "umi",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-16T14:35:17Z",
+  "discovered_at": "2026-12-17T10:04:32Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "umi.yml (blob 9866a95db707): codename 'umi', name 'Mi 10'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-16T14:35:18Z",
+      "retrieved_at": "2026-12-17T10:04:34Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/8643d27d9ae9a9121baece0695db6f85ba21e8b1/_data/devices/umi.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/434523ca96dca0db03f5da0acd80943a69046be0/_data/devices/umi.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -47,9 +47,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "9866a95db707f0d140fe134614b6bd01f1f40b5a",
-    "snapshot": "8643d27d9ae9a9121baece0695db6f85ba21e8b1",
+    "snapshot": "434523ca96dca0db03f5da0acd80943a69046be0",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/8643d27d9ae9a9121baece0695db6f85ba21e8b1/_data/devices/umi.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/434523ca96dca0db03f5da0acd80943a69046be0/_data/devices/umi.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
