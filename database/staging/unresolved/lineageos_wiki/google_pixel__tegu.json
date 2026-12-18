@@ -5,16 +5,16 @@
   "codename": "tegu",
   "codename_key": "tegu",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-17T10:04:32Z",
+  "discovered_at": "2026-12-18T09:50:11Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "tegu.yml (blob c02708457b33): codename 'tegu', name 'Pixel 9a'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-17T10:04:34Z",
+      "retrieved_at": "2026-12-18T09:50:12Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/434523ca96dca0db03f5da0acd80943a69046be0/_data/devices/tegu.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/507a9e5cc7981a4599bc87111c7a834f13779ec9/_data/devices/tegu.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -44,9 +44,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "c02708457b33238a702a29f20ccfc38194f29f3d",
-    "snapshot": "434523ca96dca0db03f5da0acd80943a69046be0",
+    "snapshot": "507a9e5cc7981a4599bc87111c7a834f13779ec9",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/434523ca96dca0db03f5da0acd80943a69046be0/_data/devices/tegu.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/507a9e5cc7981a4599bc87111c7a834f13779ec9/_data/devices/tegu.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
