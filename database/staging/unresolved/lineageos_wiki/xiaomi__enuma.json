@@ -5,16 +5,16 @@
   "codename": "enuma",
   "codename_key": "enuma",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-18T09:50:11Z",
+  "discovered_at": "2026-12-19T09:25:06Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "enuma.yml (blob f3f91176ef27): codename 'enuma', name 'Xiaomi Pad 5 Pro 5G'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-18T09:50:12Z",
+      "retrieved_at": "2026-12-19T09:25:07Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/507a9e5cc7981a4599bc87111c7a834f13779ec9/_data/devices/enuma.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/ad1e73eba4c7d32e6ebb58215acf375069549f78/_data/devices/enuma.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -46,9 +46,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "f3f91176ef27179dfa58cef5e17f9daf58be5734",
-    "snapshot": "507a9e5cc7981a4599bc87111c7a834f13779ec9",
+    "snapshot": "ad1e73eba4c7d32e6ebb58215acf375069549f78",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/507a9e5cc7981a4599bc87111c7a834f13779ec9/_data/devices/enuma.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/ad1e73eba4c7d32e6ebb58215acf375069549f78/_data/devices/enuma.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
