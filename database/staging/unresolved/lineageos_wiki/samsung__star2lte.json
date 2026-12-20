@@ -5,14 +5,14 @@
   "codename": "star2lte",
   "codename_key": "star2lte",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-19T09:25:06Z",
+  "discovered_at": "2026-12-20T09:32:47Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "star2lte.yml (blob 43d055b09440): codename 'star2lte', name 'Galaxy S9+'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-19T09:25:07Z",
+      "retrieved_at": "2026-12-20T09:32:48Z",
       "source": "lineageos_wiki",
       "url": "https://github.com/LineageOS/lineage_wiki/blob/ad1e73eba4c7d32e6ebb58215acf375069549f78/_data/devices/star2lte.yml"
     }

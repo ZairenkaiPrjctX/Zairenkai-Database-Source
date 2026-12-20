@@ -5,14 +5,14 @@
   "codename": "s3ve3gxx",
   "codename_key": "s3ve3gxx",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-19T09:25:06Z",
+  "discovered_at": "2026-12-20T09:32:47Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "s3ve3gxx.yml (blob 3cafebe0f6b3): codename 's3ve3gxx', name 'Galaxy S III Neo (Sony Camera)'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-19T09:25:07Z",
+      "retrieved_at": "2026-12-20T09:32:48Z",
       "source": "lineageos_wiki",
       "url": "https://github.com/LineageOS/lineage_wiki/blob/ad1e73eba4c7d32e6ebb58215acf375069549f78/_data/devices/s3ve3gxx.yml"
     }
