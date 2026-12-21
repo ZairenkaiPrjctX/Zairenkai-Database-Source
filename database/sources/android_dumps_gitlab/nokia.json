@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-10-19T03:41:19Z",
+  "checked_at": "2026-12-21T12:18:15Z",
   "errors": [],
   "items": [
     {
@@ -150,6 +150,23 @@
       "url": "https://gitlab.com/Android-Dumps/nokia/DDV_sprout/-/tree/9bda2f255b18eebd0c614a10570988c3f60958b2"
     },
     {
+      "item_id": "nokia/DPL_sprout@T89626AA3-user-11-RKQ1.200928.002-00WW_3_23B-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "T89626AA3-user-11-RKQ1.200928.002-00WW_3_23B-release-keys",
+        "commit": "59e23ec86004dfc95eeb2f94e2ed8ef5377ce781",
+        "committed_date": "2026-12-20T13:28:36.000+00:00",
+        "default_branch": true,
+        "last_activity_at": "2026-12-20T13:23:46.747Z",
+        "namespace_hint": "nokia",
+        "project_hint": "DPL_sprout",
+        "project_id": 90536562,
+        "project_path": "nokia/DPL_sprout"
+      },
+      "revision": "59e23ec86004dfc95eeb2f94e2ed8ef5377ce781",
+      "url": "https://gitlab.com/Android-Dumps/nokia/DPL_sprout/-/tree/59e23ec86004dfc95eeb2f94e2ed8ef5377ce781"
+    },
+    {
       "item_id": "nokia/DRD_sprout@qssi-user-12-SKQ1.220119.001-00WW_3_460-release-keys",
       "kind": "firmware",
       "metadata": {
@@ -284,6 +301,23 @@
       },
       "revision": "280d80d158538bfee19cb4f824b74777393b79cc",
       "url": "https://gitlab.com/Android-Dumps/nokia/MGKA_sprout/-/tree/280d80d158538bfee19cb4f824b74777393b79cc"
+    },
+    {
+      "item_id": "nokia/PAN_sprout@T89571AA3-user-11-RKQ1.200928.002-00WW_3_24B-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "T89571AA3-user-11-RKQ1.200928.002-00WW_3_24B-release-keys",
+        "commit": "d1125ac0d3360ab5ccadf45e70451d428b30d9db",
+        "committed_date": "2026-12-20T11:57:17.000+00:00",
+        "default_branch": true,
+        "last_activity_at": "2026-12-20T11:51:14.935Z",
+        "namespace_hint": "nokia",
+        "project_hint": "PAN_sprout",
+        "project_id": 90534411,
+        "project_path": "nokia/PAN_sprout"
+      },
+      "revision": "d1125ac0d3360ab5ccadf45e70451d428b30d9db",
+      "url": "https://gitlab.com/Android-Dumps/nokia/PAN_sprout/-/tree/d1125ac0d3360ab5ccadf45e70451d428b30d9db"
     },
     {
       "item_id": "nokia/PGN@ums9230_4h10_Natv-user-13-TP1A.220624.014-18606-release-keys",
