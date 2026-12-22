@@ -5,16 +5,16 @@
   "codename": "c1s",
   "codename_key": "c1s",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-21T10:52:02Z",
+  "discovered_at": "2026-12-22T10:28:35Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "c1s.yml (blob 1257e2df2f4f): codename 'c1s', name 'Galaxy Note20 (4G/5G)'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-21T10:52:03Z",
+      "retrieved_at": "2026-12-22T10:28:36Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/ad1e73eba4c7d32e6ebb58215acf375069549f78/_data/devices/c1s.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/e3b096394e48312cc297a5635c23c72631affac4/_data/devices/c1s.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -49,9 +49,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "1257e2df2f4f3a1b668d0fa34a241a832792fe0e",
-    "snapshot": "ad1e73eba4c7d32e6ebb58215acf375069549f78",
+    "snapshot": "e3b096394e48312cc297a5635c23c72631affac4",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/ad1e73eba4c7d32e6ebb58215acf375069549f78/_data/devices/c1s.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/e3b096394e48312cc297a5635c23c72631affac4/_data/devices/c1s.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
