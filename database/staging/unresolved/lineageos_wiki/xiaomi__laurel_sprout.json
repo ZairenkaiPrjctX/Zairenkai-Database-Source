@@ -5,16 +5,16 @@
   "codename": "laurel_sprout",
   "codename_key": "laurel_sprout",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-22T10:28:35Z",
+  "discovered_at": "2026-12-23T10:24:44Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "laurel_sprout.yml (blob 5d42dc765724): codename 'laurel_sprout', name 'Mi A3'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-22T10:28:36Z",
+      "retrieved_at": "2026-12-23T10:24:46Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/e3b096394e48312cc297a5635c23c72631affac4/_data/devices/laurel_sprout.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/60ac8efe0cf4a922097c4bc901f2bdc2c02bf226/_data/devices/laurel_sprout.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -47,9 +47,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "5d42dc7657247ec13b8d7756fb69abb3dc580ee4",
-    "snapshot": "e3b096394e48312cc297a5635c23c72631affac4",
+    "snapshot": "60ac8efe0cf4a922097c4bc901f2bdc2c02bf226",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/e3b096394e48312cc297a5635c23c72631affac4/_data/devices/laurel_sprout.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/60ac8efe0cf4a922097c4bc901f2bdc2c02bf226/_data/devices/laurel_sprout.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
