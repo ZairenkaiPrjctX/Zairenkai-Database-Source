@@ -5,16 +5,16 @@
   "codename": "Mi8917",
   "codename_key": "mi8917",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-22T10:28:35Z",
+  "discovered_at": "2026-12-23T10:24:44Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "Mi8917_variant1.yml (blob 28a133dae1a0): codename 'Mi8917', name 'Redmi 4A'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-22T10:28:36Z",
+      "retrieved_at": "2026-12-23T10:24:46Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/e3b096394e48312cc297a5635c23c72631affac4/_data/devices/Mi8917_variant1.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/60ac8efe0cf4a922097c4bc901f2bdc2c02bf226/_data/devices/Mi8917_variant1.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -49,9 +49,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "28a133dae1a0d4194ff144ab9551a950e2caac15",
-    "snapshot": "e3b096394e48312cc297a5635c23c72631affac4",
+    "snapshot": "60ac8efe0cf4a922097c4bc901f2bdc2c02bf226",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/e3b096394e48312cc297a5635c23c72631affac4/_data/devices/Mi8917_variant1.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/60ac8efe0cf4a922097c4bc901f2bdc2c02bf226/_data/devices/Mi8917_variant1.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
