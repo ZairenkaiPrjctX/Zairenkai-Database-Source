@@ -5,14 +5,14 @@
   "codename": "guacamoleb",
   "codename_key": "guacamoleb",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-23T10:24:44Z",
+  "discovered_at": "2026-12-24T10:39:40Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "guacamoleb.yml (blob 1a9a21a47f44): codename 'guacamoleb', name '7'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-23T10:24:46Z",
+      "retrieved_at": "2026-12-24T10:39:40Z",
       "source": "lineageos_wiki",
       "url": "https://github.com/LineageOS/lineage_wiki/blob/60ac8efe0cf4a922097c4bc901f2bdc2c02bf226/_data/devices/guacamoleb.yml"
     }
