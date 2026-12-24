@@ -5,14 +5,14 @@
   "codename": "miatoll",
   "codename_key": "miatoll",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-23T10:24:44Z",
+  "discovered_at": "2026-12-24T10:39:40Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "miatoll_variant1.yml (blob 65f6c0da421e): codename 'miatoll', name 'POCO M2 Pro'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-23T10:24:46Z",
+      "retrieved_at": "2026-12-24T10:39:40Z",
       "source": "lineageos_wiki",
       "url": "https://github.com/LineageOS/lineage_wiki/blob/60ac8efe0cf4a922097c4bc901f2bdc2c02bf226/_data/devices/miatoll_variant1.yml"
     }
