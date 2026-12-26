@@ -5,14 +5,14 @@
   "codename": "mars",
   "codename_key": "mars",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-25T10:47:03Z",
+  "discovered_at": "2026-12-26T10:17:04Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "mars.yml (blob 2eb1d93bf44f): codename 'mars', name 'Mi 11 Pro'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-25T10:47:04Z",
+      "retrieved_at": "2026-12-26T10:17:04Z",
       "source": "lineageos_wiki",
       "url": "https://github.com/LineageOS/lineage_wiki/blob/f09fc3896481b5f9c2f468c6c374b502b2806691/_data/devices/mars.yml"
     }
