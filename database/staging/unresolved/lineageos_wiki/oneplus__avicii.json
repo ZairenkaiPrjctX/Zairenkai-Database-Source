@@ -5,16 +5,16 @@
   "codename": "avicii",
   "codename_key": "avicii",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-26T10:17:04Z",
+  "discovered_at": "2026-12-27T10:29:50Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "avicii.yml (blob 7084338da5c7): codename 'avicii', name 'Nord'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-26T10:17:04Z",
+      "retrieved_at": "2026-12-27T10:29:51Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/f09fc3896481b5f9c2f468c6c374b502b2806691/_data/devices/avicii.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/71a07a9714aa769138f48cd6c77c5727189ad35d/_data/devices/avicii.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -47,9 +47,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "7084338da5c7eb22fddf2a98603e60af89200995",
-    "snapshot": "f09fc3896481b5f9c2f468c6c374b502b2806691",
+    "snapshot": "71a07a9714aa769138f48cd6c77c5727189ad35d",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/f09fc3896481b5f9c2f468c6c374b502b2806691/_data/devices/avicii.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/71a07a9714aa769138f48cd6c77c5727189ad35d/_data/devices/avicii.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
