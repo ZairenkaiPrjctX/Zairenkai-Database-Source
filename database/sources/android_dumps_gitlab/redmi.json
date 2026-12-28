@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T12:18:15Z",
+  "checked_at": "2026-12-28T13:39:41Z",
   "errors": [],
   "items": [
     {
@@ -116,8 +116,8 @@
         "branch": "angelican-user-11-RP1A.200720.011-V12.5.3.0.RCSMIXM-release-keys",
         "commit": "cda801205c05f5d977fcfbf2f093bc1f79194658",
         "committed_date": "2023-05-30T08:56:20.000+00:00",
-        "default_branch": true,
-        "last_activity_at": "2023-05-30T08:56:18.223Z",
+        "default_branch": false,
+        "last_activity_at": "2026-12-26T08:51:52.059Z",
         "namespace_hint": "redmi",
         "project_hint": "angelican",
         "project_id": 46425811,
@@ -125,6 +125,23 @@
       },
       "revision": "cda801205c05f5d977fcfbf2f093bc1f79194658",
       "url": "https://gitlab.com/Android-Dumps/redmi/angelican/-/tree/cda801205c05f5d977fcfbf2f093bc1f79194658"
+    },
+    {
+      "item_id": "redmi/angelican@angelican-user-11-RP1A.200720.011-V12.5.9.0.RCSEUOR-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "angelican-user-11-RP1A.200720.011-V12.5.9.0.RCSEUOR-release-keys",
+        "commit": "07c3cb7e5c0a22cf7166f89b65aea02b001783e6",
+        "committed_date": "2026-12-26T08:59:48.000+00:00",
+        "default_branch": true,
+        "last_activity_at": "2026-12-26T08:51:52.059Z",
+        "namespace_hint": "redmi",
+        "project_hint": "angelican",
+        "project_id": 46425811,
+        "project_path": "redmi/angelican"
+      },
+      "revision": "07c3cb7e5c0a22cf7166f89b65aea02b001783e6",
+      "url": "https://gitlab.com/Android-Dumps/redmi/angelican/-/tree/07c3cb7e5c0a22cf7166f89b65aea02b001783e6"
     },
     {
       "item_id": "redmi/begonia@begonia-user-11-RP1A.200720.011-V12.5.4.0.RGGCNXM-release-keys",
@@ -297,6 +314,23 @@
       "url": "https://gitlab.com/Android-Dumps/redmi/camellia/-/tree/abd57a99bf26e65da04c11e399c85cbdd252bff1"
     },
     {
+      "item_id": "redmi/canberra@missi-user-17-CP2A.260605.016-17OS4.0.261217.142214944.MTPECN.S-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "missi-user-17-CP2A.260605.016-17OS4.0.261217.142214944.MTPECN.S-release-keys",
+        "commit": "b9d2542b705aabed1a5bf4447c1c01fbfa309f29",
+        "committed_date": "2026-12-23T06:53:49.000+00:00",
+        "default_branch": true,
+        "last_activity_at": "2026-12-23T06:32:14.849Z",
+        "namespace_hint": "redmi",
+        "project_hint": "canberra",
+        "project_id": 90652082,
+        "project_path": "redmi/canberra"
+      },
+      "revision": "b9d2542b705aabed1a5bf4447c1c01fbfa309f29",
+      "url": "https://gitlab.com/Android-Dumps/redmi/canberra/-/tree/b9d2542b705aabed1a5bf4447c1c01fbfa309f29"
+    },
+    {
       "item_id": "redmi/cattail@cattail-user-10-QP1A.190711.020-V12.0.15.0.QCTINXM-release-keys",
       "kind": "firmware",
       "metadata": {
@@ -406,7 +440,7 @@
         "commit": "32e981a840ec6ee4a250a68abd79db15d760cbc1",
         "committed_date": "2023-04-16T10:42:32.000+05:30",
         "default_branch": false,
-        "last_activity_at": "2025-01-30T22:07:26.319Z",
+        "last_activity_at": "2026-12-26T08:53:26.743Z",
         "namespace_hint": "redmi",
         "project_hint": "dandelion",
         "project_id": 45138847,
@@ -423,7 +457,7 @@
         "commit": "4034fe536061a2a81f42df5aea68423857ab9985",
         "committed_date": "2023-06-29T08:59:40.000+00:00",
         "default_branch": false,
-        "last_activity_at": "2025-01-30T22:07:26.319Z",
+        "last_activity_at": "2026-12-26T08:53:26.743Z",
         "namespace_hint": "redmi",
         "project_hint": "dandelion",
         "project_id": 45138847,
@@ -433,6 +467,23 @@
       "url": "https://gitlab.com/Android-Dumps/redmi/dandelion/-/tree/4034fe536061a2a81f42df5aea68423857ab9985"
     },
     {
+      "item_id": "redmi/dandelion@dandelion-user-11-RP1A.200720.011-V12.5.16.0.RCZMIXM-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "dandelion-user-11-RP1A.200720.011-V12.5.16.0.RCZMIXM-release-keys",
+        "commit": "bacd24852e348ac6f07bbb6d9bd18afae626908d",
+        "committed_date": "2026-12-26T08:59:33.000+00:00",
+        "default_branch": true,
+        "last_activity_at": "2026-12-26T08:53:26.743Z",
+        "namespace_hint": "redmi",
+        "project_hint": "dandelion",
+        "project_id": 45138847,
+        "project_path": "redmi/dandelion"
+      },
+      "revision": "bacd24852e348ac6f07bbb6d9bd18afae626908d",
+      "url": "https://gitlab.com/Android-Dumps/redmi/dandelion/-/tree/bacd24852e348ac6f07bbb6d9bd18afae626908d"
+    },
+    {
       "item_id": "redmi/dandelion@dandelion-user-11-RP1A.200720.011-V12.5.18.0.RCZINXM-release-keys",
       "kind": "firmware",
       "metadata": {
@@ -440,7 +491,7 @@
         "commit": "77fe37787f8edd80243eca21d71cc586e90632fc",
         "committed_date": "2025-01-30T22:07:19.000+00:00",
         "default_branch": false,
-        "last_activity_at": "2025-01-30T22:07:26.319Z",
+        "last_activity_at": "2026-12-26T08:53:26.743Z",
         "namespace_hint": "redmi",
         "project_hint": "dandelion",
         "project_id": 45138847,
@@ -457,7 +508,7 @@
         "commit": "d2f86d412ecb1e243bf9353c0d6a57d1fcfc2a37",
         "committed_date": "2023-04-13T17:01:53.000+05:30",
         "default_branch": false,
-        "last_activity_at": "2025-01-30T22:07:26.319Z",
+        "last_activity_at": "2026-12-26T08:53:26.743Z",
         "namespace_hint": "redmi",
         "project_hint": "dandelion",
         "project_id": 45138847,
@@ -473,8 +524,8 @@
         "branch": "dandelion-user-11-RP1A.200720.011-V12.5.9.0.RCZMIXM-release-keys",
         "commit": "d2b1ebc4b203471b381592c2ce8f1c53bc0391ff",
         "committed_date": "2024-01-05T07:23:15.000+00:00",
-        "default_branch": true,
-        "last_activity_at": "2025-01-30T22:07:26.319Z",
+        "default_branch": false,
+        "last_activity_at": "2026-12-26T08:53:26.743Z",
         "namespace_hint": "redmi",
         "project_hint": "dandelion",
         "project_id": 45138847,
@@ -839,6 +890,23 @@
       },
       "revision": "c24124160b8f4268a182c9074e065a41aa463940",
       "url": "https://gitlab.com/Android-Dumps/redmi/ice/-/tree/c24124160b8f4268a182c9074e065a41aa463940"
+    },
+    {
+      "item_id": "redmi/iolite@missi-user-16-BP2A.250605.031.A3-OS3.0.303.0.WDQINXM-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "missi-user-16-BP2A.250605.031.A3-OS3.0.303.0.WDQINXM-release-keys",
+        "commit": "95e44bc7512ded299ab151285f8d90fff70c1821",
+        "committed_date": "2026-12-24T05:28:11.000+00:00",
+        "default_branch": true,
+        "last_activity_at": "2026-12-24T05:11:46.587Z",
+        "namespace_hint": "redmi",
+        "project_hint": "iolite",
+        "project_id": 90695256,
+        "project_path": "redmi/iolite"
+      },
+      "revision": "95e44bc7512ded299ab151285f8d90fff70c1821",
+      "url": "https://gitlab.com/Android-Dumps/redmi/iolite/-/tree/95e44bc7512ded299ab151285f8d90fff70c1821"
     },
     {
       "item_id": "redmi/joyeuse@V13.0.5.0.SJZIDXM",
@@ -1731,8 +1799,8 @@
         "branch": "missi-user-13-TP1A.220624.014-V14.0.11.0.TGOMIXM-release-keys",
         "commit": "49868ed36753445233369b15e91e4118c2481bbd",
         "committed_date": "2023-07-01T17:28:06.000+00:00",
-        "default_branch": true,
-        "last_activity_at": "2023-07-01T17:28:04.082Z",
+        "default_branch": false,
+        "last_activity_at": "2026-12-26T12:01:36.413Z",
         "namespace_hint": "redmi",
         "project_hint": "water",
         "project_id": 47325385,
@@ -1740,6 +1808,40 @@
       },
       "revision": "49868ed36753445233369b15e91e4118c2481bbd",
       "url": "https://gitlab.com/Android-Dumps/redmi/water/-/tree/49868ed36753445233369b15e91e4118c2481bbd"
+    },
+    {
+      "item_id": "redmi/water@missi-user-13-TP1A.220624.014-V14.0.44.0.TGOMIXM-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "missi-user-13-TP1A.220624.014-V14.0.44.0.TGOMIXM-release-keys",
+        "commit": "f51e8ae3310e7c1d6a78266bdd0ffaa004dc7331",
+        "committed_date": "2026-12-26T12:08:15.000+00:00",
+        "default_branch": true,
+        "last_activity_at": "2026-12-26T12:01:36.413Z",
+        "namespace_hint": "redmi",
+        "project_hint": "water",
+        "project_id": 47325385,
+        "project_path": "redmi/water"
+      },
+      "revision": "f51e8ae3310e7c1d6a78266bdd0ffaa004dc7331",
+      "url": "https://gitlab.com/Android-Dumps/redmi/water/-/tree/f51e8ae3310e7c1d6a78266bdd0ffaa004dc7331"
+    },
+    {
+      "item_id": "redmi/zadar@missi-user-17-CP2A.260605.016-17OS4.0.261202.225538748.MTPECN.S-release-keys",
+      "kind": "firmware",
+      "metadata": {
+        "branch": "missi-user-17-CP2A.260605.016-17OS4.0.261202.225538748.MTPECN.S-release-keys",
+        "commit": "435ab73ae5662f84e4bcf070e89065e2e3b2dd94",
+        "committed_date": "2026-12-23T06:51:56.000+00:00",
+        "default_branch": true,
+        "last_activity_at": "2026-12-23T06:32:11.070Z",
+        "namespace_hint": "redmi",
+        "project_hint": "zadar",
+        "project_id": 90652081,
+        "project_path": "redmi/zadar"
+      },
+      "revision": "435ab73ae5662f84e4bcf070e89065e2e3b2dd94",
+      "url": "https://gitlab.com/Android-Dumps/redmi/zadar/-/tree/435ab73ae5662f84e4bcf070e89065e2e3b2dd94"
     }
   ],
   "provider_id": "android_dumps_gitlab",
