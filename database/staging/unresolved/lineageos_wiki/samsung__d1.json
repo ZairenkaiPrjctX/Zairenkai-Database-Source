@@ -5,16 +5,16 @@
   "codename": "d1",
   "codename_key": "d1",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-29T11:18:07Z",
+  "discovered_at": "2026-12-30T10:55:51Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
-      "detail": "d1.yml (blob 470ddc5c0b35): codename 'd1', name 'Galaxy Note10'",
+      "detail": "d1.yml (blob 3df62858b8a8): codename 'd1', name 'Galaxy Note10'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-29T11:18:08Z",
+      "retrieved_at": "2026-12-30T10:55:52Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/670c330e4b7e28ef5ea1184d8d1bedf8653f64c1/_data/devices/d1.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/6cea4cf5b51d27dfb96219ec943678f4d73d16e8/_data/devices/d1.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -46,10 +46,10 @@
   },
   "source": {
     "provider_id": "lineageos_wiki",
-    "revision": "470ddc5c0b35afcc9e4c4d47411dc58400348fba",
-    "snapshot": "670c330e4b7e28ef5ea1184d8d1bedf8653f64c1",
+    "revision": "3df62858b8a884c7b056b868ad8f25e05b08ff20",
+    "snapshot": "6cea4cf5b51d27dfb96219ec943678f4d73d16e8",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/670c330e4b7e28ef5ea1184d8d1bedf8653f64c1/_data/devices/d1.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/6cea4cf5b51d27dfb96219ec943678f4d73d16e8/_data/devices/d1.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {

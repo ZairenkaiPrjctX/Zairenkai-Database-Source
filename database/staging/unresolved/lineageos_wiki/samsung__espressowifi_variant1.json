@@ -5,16 +5,16 @@
   "codename": "espressowifi",
   "codename_key": "espressowifi",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-29T11:18:07Z",
+  "discovered_at": "2026-12-30T10:55:51Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "espressowifi_variant1.yml (blob 512d81d59595): codename 'espressowifi', name 'Galaxy Tab 2 7.0 (Wi-Fi / Wi-Fi + IR)'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-29T11:18:08Z",
+      "retrieved_at": "2026-12-30T10:55:52Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/670c330e4b7e28ef5ea1184d8d1bedf8653f64c1/_data/devices/espressowifi_variant1.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/6cea4cf5b51d27dfb96219ec943678f4d73d16e8/_data/devices/espressowifi_variant1.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -49,9 +49,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "512d81d595956542deef955c8ee719f6ec92accb",
-    "snapshot": "670c330e4b7e28ef5ea1184d8d1bedf8653f64c1",
+    "snapshot": "6cea4cf5b51d27dfb96219ec943678f4d73d16e8",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/670c330e4b7e28ef5ea1184d8d1bedf8653f64c1/_data/devices/espressowifi_variant1.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/6cea4cf5b51d27dfb96219ec943678f4d73d16e8/_data/devices/espressowifi_variant1.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
