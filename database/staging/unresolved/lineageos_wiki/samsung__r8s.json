@@ -5,16 +5,16 @@
   "codename": "r8s",
   "codename_key": "r8s",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-30T10:55:51Z",
+  "discovered_at": "2026-12-31T11:15:32Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "r8s.yml (blob 12fa0c312489): codename 'r8s', name 'Galaxy S20 FE (Exynos)'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-30T10:55:52Z",
+      "retrieved_at": "2026-12-31T11:15:33Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/6cea4cf5b51d27dfb96219ec943678f4d73d16e8/_data/devices/r8s.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/4e37025f36e3032fbdc24747d617447f3df99a2d/_data/devices/r8s.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -47,9 +47,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "12fa0c3124890a59d9ac45601a467a9643c65382",
-    "snapshot": "6cea4cf5b51d27dfb96219ec943678f4d73d16e8",
+    "snapshot": "4e37025f36e3032fbdc24747d617447f3df99a2d",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/6cea4cf5b51d27dfb96219ec943678f4d73d16e8/_data/devices/r8s.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/4e37025f36e3032fbdc24747d617447f3df99a2d/_data/devices/r8s.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
