@@ -5,16 +5,16 @@
   "codename": "sweet",
   "codename_key": "sweet",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-30T10:55:51Z",
+  "discovered_at": "2026-12-31T11:15:32Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "sweet_variant3.yml (blob fc07c0fcbcad): codename 'sweet', name 'Redmi Note 10 Pro Max (India)'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-30T10:55:52Z",
+      "retrieved_at": "2026-12-31T11:15:33Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/6cea4cf5b51d27dfb96219ec943678f4d73d16e8/_data/devices/sweet_variant3.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/4e37025f36e3032fbdc24747d617447f3df99a2d/_data/devices/sweet_variant3.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -46,9 +46,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "fc07c0fcbcad8590a1a371bfec78ce3dfeb01396",
-    "snapshot": "6cea4cf5b51d27dfb96219ec943678f4d73d16e8",
+    "snapshot": "4e37025f36e3032fbdc24747d617447f3df99a2d",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/6cea4cf5b51d27dfb96219ec943678f4d73d16e8/_data/devices/sweet_variant3.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/4e37025f36e3032fbdc24747d617447f3df99a2d/_data/devices/sweet_variant3.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
