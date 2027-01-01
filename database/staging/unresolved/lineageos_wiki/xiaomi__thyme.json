@@ -5,16 +5,16 @@
   "codename": "thyme",
   "codename_key": "thyme",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-31T11:15:32Z",
+  "discovered_at": "2027-01-01T11:24:53Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "thyme.yml (blob 296259c2205f): codename 'thyme', name 'Mi 10S'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-31T11:15:33Z",
+      "retrieved_at": "2027-01-01T11:24:54Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/4e37025f36e3032fbdc24747d617447f3df99a2d/_data/devices/thyme.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/c3a3eb9b55fded9d73048ce1db85d63d44950ade/_data/devices/thyme.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -46,9 +46,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "296259c2205fe7ace9a20e10ca3485390b5a6512",
-    "snapshot": "4e37025f36e3032fbdc24747d617447f3df99a2d",
+    "snapshot": "c3a3eb9b55fded9d73048ce1db85d63d44950ade",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/4e37025f36e3032fbdc24747d617447f3df99a2d/_data/devices/thyme.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/c3a3eb9b55fded9d73048ce1db85d63d44950ade/_data/devices/thyme.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
