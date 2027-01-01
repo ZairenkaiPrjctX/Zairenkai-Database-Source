@@ -5,16 +5,16 @@
   "codename": "sphynx",
   "codename_key": "sphynx",
   "codename_status": "community_reported",
-  "discovered_at": "2026-12-31T11:15:32Z",
+  "discovered_at": "2027-01-01T11:24:53Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "sphynx.yml (blob 51db1b0d029c): codename 'sphynx', name 'Pixel C (Linux 4.9)'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2026-12-31T11:15:33Z",
+      "retrieved_at": "2027-01-01T11:24:54Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/4e37025f36e3032fbdc24747d617447f3df99a2d/_data/devices/sphynx.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/c3a3eb9b55fded9d73048ce1db85d63d44950ade/_data/devices/sphynx.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -46,9 +46,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "51db1b0d029cd6cd29828ab17d93105182cbe4ea",
-    "snapshot": "4e37025f36e3032fbdc24747d617447f3df99a2d",
+    "snapshot": "c3a3eb9b55fded9d73048ce1db85d63d44950ade",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/4e37025f36e3032fbdc24747d617447f3df99a2d/_data/devices/sphynx.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/c3a3eb9b55fded9d73048ce1db85d63d44950ade/_data/devices/sphynx.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
