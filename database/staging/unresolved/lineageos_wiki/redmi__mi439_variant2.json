@@ -5,16 +5,16 @@
   "codename": "Mi439",
   "codename_key": "mi439",
   "codename_status": "community_reported",
-  "discovered_at": "2027-01-01T11:24:53Z",
+  "discovered_at": "2027-01-02T10:35:48Z",
   "distribution_status": "metadata_only",
   "evidence": [
     {
       "confidence": 0.5,
       "detail": "Mi439_variant2.yml (blob 0da341006f89): codename 'Mi439', name 'Redmi 8'",
       "evidence_type": "community_repository",
-      "retrieved_at": "2027-01-01T11:24:54Z",
+      "retrieved_at": "2027-01-02T10:35:50Z",
       "source": "lineageos_wiki",
-      "url": "https://github.com/LineageOS/lineage_wiki/blob/c3a3eb9b55fded9d73048ce1db85d63d44950ade/_data/devices/Mi439_variant2.yml"
+      "url": "https://github.com/LineageOS/lineage_wiki/blob/ed5f76dbb5bffa0628dc857efa66fc44b26380c8/_data/devices/Mi439_variant2.yml"
     }
   ],
   "firmware_payload_ingested": false,
@@ -50,9 +50,9 @@
   "source": {
     "provider_id": "lineageos_wiki",
     "revision": "0da341006f8904700215f9c8959e1d0e85f34e2e",
-    "snapshot": "c3a3eb9b55fded9d73048ce1db85d63d44950ade",
+    "snapshot": "ed5f76dbb5bffa0628dc857efa66fc44b26380c8",
     "source_type": "community_repository",
-    "url": "https://github.com/LineageOS/lineage_wiki/blob/c3a3eb9b55fded9d73048ce1db85d63d44950ade/_data/devices/Mi439_variant2.yml"
+    "url": "https://github.com/LineageOS/lineage_wiki/blob/ed5f76dbb5bffa0628dc857efa66fc44b26380c8/_data/devices/Mi439_variant2.yml"
   },
   "unresolved_reason": "community source only; needs firmware build.prop or official source to verify the codename",
   "verification": {
